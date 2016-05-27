@@ -1,6 +1,3 @@
-#LwM2M-HOPCore wiki
-
-
 ##Index
 * HOP Core device information
 * Software information
