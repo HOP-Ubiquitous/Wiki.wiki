@@ -8,4 +8,4 @@
   1. HOP Core (beacon/locator/temperature/button)
 
 3 Homard
-  1. REST API
+  1. REST API to manage devices
